@@ -4,8 +4,12 @@
   "description": "Base16 Black Metal (Burzum) adapted from the Zed theme, with legibility fixes.",
   "version": "0.1.0",
   "publisher": "andrii",
-  "engines": { "vscode": "^1.70.0" },
-  "categories": ["Themes"],
+  "engines": {
+    "vscode": "^1.70.0"
+  },
+  "categories": [
+    "Themes"
+  ],
   "contributes": {
     "themes": [
       {
@@ -14,5 +18,16 @@
         "path": "./themes/burzum-color-theme.json"
       }
     ]
-  }
+  },
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/LukashevychAndrii/burzum-theme"
+  },
+  "keywords": [
+    "theme",
+    "dark",
+    "black metal",
+    "base16"
+  ]
 }
