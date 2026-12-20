@@ -3,7 +3,7 @@
   "displayName": "Black Metal (Burzum)",
   "description": "Base16 Black Metal (Burzum) adapted from the Zed theme, with legibility fixes.",
   "version": "0.1.0",
-  "publisher": "andrii",
+  "publisher": "andriilukashevych",
   "engines": {
     "vscode": "^1.70.0"
   },
