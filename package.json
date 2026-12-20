@@ -1,8 +1,8 @@
 {
   "name": "black-metal-burzum",
   "displayName": "Black Metal (Burzum)",
-  "description": "Base16 Black Metal (Burzum) adapted from the Zed theme, with legibility fixes.",
-  "version": "0.1.0",
+  "description": "Base16 Black Metal (Burzum) theme for VS Code.",
+  "version": "0.1.1",
   "publisher": "andriilukashevych",
   "engines": {
     "vscode": "^1.70.0"
